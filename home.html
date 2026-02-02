@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>UPNA - Universidad Pública de Navarra</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top shadow-sm">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="#">
+                <img src="./images/logo.png" class="img-fluid" alt="Logo UPNA" style="max-height: 50px; width: auto;">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Estudios
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Grado</a></li>
+                            <li><a class="dropdown-item" href="#">Másteres</a></li>
+                            <li><a class="dropdown-item" href="#">Doctorado</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Investigación
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Institutos</a></li>
+                            <li><a class="dropdown-item" href="#">Proyectos</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            La UPNA
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Campus</a></li>
+                            <li><a class="dropdown-item" href="#">Contacto</a></li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <form class="d-flex me-3 mb-2 mb-lg-0" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Buscar">
+                    <button class="btn btn-outline-danger" type="submit">Buscar</button>
+                </form>
+
+                <div class="btn-group" role="group" aria-label="Selector de idioma">
+                    <input type="radio" class="btn-check" name="btnradio" id="btnradio1" autocomplete="off" checked>
+                    <label class="btn btn-outline-danger" for="btnradio1">ES</label>
+
+                    <input type="radio" class="btn-check" name="btnradio" id="btnradio2" autocomplete="off">
+                    <label class="btn btn-outline-danger" for="btnradio2">EU</label>
+
+                    <input type="radio" class="btn-check" name="btnradio" id="btnradio3" autocomplete="off">
+                    <label class="btn btn-outline-danger" for="btnradio3">EN</label>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+
+    <div id="carouselExampleFade" class="carousel slide carousel-fade">
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+                <div class="ratio" style="--bs-aspect-ratio: 30%;">
+                    <img src="./images/upna1.jpeg" class="object-fit-cover" alt="Estudiantes UPNA">
+
+                    <div class="carousel-caption d-none d-md-block">
+                        <h1 class="animate__animated animate__fadeInDown display-4 fw-bold">Bienvenidos a la UPNA</h1>
+                        <p class="animate__animated animate__fadeInUp animate__delay-1s fs-5">Excelencia académica e
+                            investigación</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <div class="ratio" style="--bs-aspect-ratio: 30%;">
+                    <img src="./images/upna2.jpeg" class="object-fit-cover" alt="Biblioteca">
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <div class="ratio" style="--bs-aspect-ratio: 30%;">
+                    <img src="./images/upna3.jpeg" class="object-fit-cover" alt="Campus">
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <div class="ratio" style="--bs-aspect-ratio: 30%;">
+                    <img src="./images/upna4.jpeg" class="object-fit-cover" alt="Laboratorios">
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <div class="ratio" style="--bs-aspect-ratio: 30%;">
+                    <img src="./images/upna5.jpeg" class="object-fit-cover" alt="Zonas verdes">
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <div class="ratio" style="--bs-aspect-ratio: 30%;">
+                    <img src="./images/upna6.jpeg" class="object-fit-cover" alt="Rectorado">
+                </div>
+            </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+        </button>
+    </div>
+
+
+    <div class="container-fluid bg-light py-5">
+        <div class="container">
+            <div class="row align-items-center g-4">
+
+                <div class="col-12 col-md-6">
+                    <div class="bg-white p-4 rounded shadow">
+                        <h3 class="fw-bold mb-3">Acceso Estudiantes</h3>
+                        <form>
+                            <div class="form-floating mb-3">
+                                <input type="email" class="form-control" id="floatingInput"
+                                    placeholder="name@example.com">
+                                <label for="floatingInput">Correo electrónico</label>
+                            </div>
+                            <div class="form-floating mb-3">
+                                <input type="password" class="form-control" id="floatingPassword"
+                                    placeholder="Password">
+                                <label for="floatingPassword">Contraseña</label>
+                            </div>
+                            <div class="d-grid">
+                                <button class="btn btn-danger btn-lg" type="submit">Entrar al Portal</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <img src="./images/mapa.png" class="img-fluid w-100 h-100 object-fit-cover rounded shadow"
+                        alt="Mapa de localización UPNA">
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container my-5">
+
+        <div class="row align-items-center mb-5">
+            <div class="col-12 col-md-6 mb-3 mb-md-0">
+                <img src="./images/upna5.jpeg" class="img-fluid rounded shadow" alt="Estudiantes en el campus">
+            </div>
+            <div class="col-12 col-md-6 p-4">
+                <h2 class="fw-bold display-6">Formación Práctica</h2>
+                <p class="lead text-secondary">
+                    Nuestros laboratorios están equipados con la última tecnología.
+                    Apostamos por una enseñanza donde "aprender haciendo" es la prioridad.
+                </p>
+                <a href="#" class="btn btn-outline-danger">Conocer Grados</a>
+            </div>
+        </div>
+
+        <div class="row align-items-center mb-5">
+            <div class="col-12 col-md-6 p-4 order-2 order-md-1">
+                <h2 class="fw-bold display-6">Campus Internacional</h2>
+                <p class="lead text-secondary">
+                    Con convenios en más de 50 países, la UPNA te abre las puertas al mundo.
+                    Estudia idiomas y vive una experiencia Erasmus inolvidable.
+                </p>
+                <a href="#" class="btn btn-outline-danger">Movilidad Internacional</a>
+            </div>
+            <div class="col-12 col-md-6 mb-3 mb-md-0 order-1 order-md-2">
+                <img src="./images/upna3.jpeg" class="img-fluid rounded shadow" alt="Erasmus UPNA">
+            </div>
+        </div>
+
+
+        <div class="row text-center mt-5 mb-4">
+            <div class="col-12">
+                <h3 class="fw-bold text-danger">La UPNA en cifras</h3>
+            </div>
+        </div>
+
+        <div class="row text-center">
+            <div class="col-12 col-md-6 col-lg-3 mb-4">
+                <div class="card h-100 border-0 shadow-sm py-4">
+                    <div class="card-body">
+                        <h1 class="display-4 fw-bold text-danger">95%</h1>
+                        <h5 class="card-title">Inserción Laboral</h5>
+                        <p class="card-text small text-muted">Estudiantes trabajando al año.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-3 mb-4">
+                <div class="card h-100 border-0 shadow-sm py-4">
+                    <div class="card-body">
+                        <h1 class="display-4 fw-bold text-danger">+30</h1>
+                        <h5 class="card-title">Grados Oficiales</h5>
+                        <p class="card-text small text-muted">Oferta académica actual.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-3 mb-4">
+                <div class="card h-100 border-0 shadow-sm py-4">
+                    <div class="card-body">
+                        <h1 class="display-4 fw-bold text-danger">Top 5</h1>
+                        <h5 class="card-title">Investigación</h5>
+                        <p class="card-text small text-muted">Impacto científico global.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-3 mb-4">
+                <div class="card h-100 border-0 shadow-sm py-4">
+                    <div class="card-body">
+                        <h1 class="display-4 fw-bold text-danger">2k+</h1>
+                        <h5 class="card-title">Becas</h5>
+                        <p class="card-text small text-muted">Ayudas al estudio.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="row justify-content-center mt-5">
+            <div class="col-12 col-lg-8">
+                <h3 class="text-center mb-4 fw-bold text-danger">Preguntas Frecuentes</h3>
+
+                <div class="accordion shadow-sm" id="accordionUPNA">
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                ¿Cuándo comienza el periodo de matriculación?
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionUPNA">
+                            <div class="accordion-body">
+                                El periodo ordinario suele abrirse en junio para preinscripción y en julio para
+                                matrícula.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                ¿Ofrece la UPNA becas propias?
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionUPNA">
+                            <div class="accordion-body">
+                                Sí, además de las becas del Ministerio, la UPNA cuenta con ayudas propias.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                ¿Dónde se encuentra el campus?
+                            </button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionUPNA">
+                            <div class="accordion-body">
+                                Se encuentra en la zona sur de Pamplona, campus de Arrosadia.
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </div> <footer class="bg-dark text-white pt-5 pb-4 mt-auto w-100">
+        <div class="container text-center text-md-start">
+            <div class="row text-center text-md-start">
+
+                <div class="col-12 col-md-4 mb-3 mx-auto">
+                    <h5 class="text-uppercase fw-bold text-danger mb-4">La Universidad</h5>
+                    <p>La UPNA es una institución pública joven y dinámica.</p>
+                </div>
+
+                <div class="col-12 col-md-4 mb-3 mx-auto">
+                    <h5 class="text-uppercase fw-bold text-danger mb-4">Enlaces</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Biblioteca</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Campus Virtual</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-md-4 mb-3 mx-auto">
+                    <h5 class="text-uppercase fw-bold text-danger mb-4">Contacto</h5>
+                    <p>Campus Arrosadia, Pamplona</p>
+                </div>
+
+            </div>
+
+            <hr class="mb-4">
+
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p>© 2026 UPNA - Todos los derechos reservados</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+
+</body>
+
+</html>
